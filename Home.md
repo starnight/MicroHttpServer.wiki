@@ -6,3 +6,40 @@ For writing Micro HTTP Server, the developer has studied [eserv](https://code.go
 However, most of them use the thread or fork libraries to fulfill the concurrency requirements.
 To have an HTTP server on the OS with restricted resource which does not provide thread or fork features, ones may only uses the **select** function to serve multi clients concurrently.
 Therefore, Micro HTTP Server is built for the purpose.
+
+## Demo
+
+Get the code ```git clone https://github.com/starnight/MicroHttpServer.git```.
+
+### Python Version
+
+It will need Python 3.2 or above.
+
+```sh
+cd py-version
+python3 main.py
+```
+
+Open your web browser and access the URL: http://localhost:8000
+
+### C Version
+
+It will need make and GCC for building.
+
+```sh
+cd c-version
+make
+./microhttpserver
+```
+
+Open your web browser and access the URL: http://localhost:8001
+
+## Reference
+
+* [RFC 2616](https://tools.ietf.org/html/rfc2616)
+* [eserv](https://code.google.com/p/eserv/source/browse/)
+* [Tiny HTTPd](http://tinyhttpd.cvs.sourceforge.net/viewvc/tinyhttpd/tinyhttpd/)
+
+## License
+
+Micro HTTP Server's code uses the BSD license, see our **LICENSE.md** file.
