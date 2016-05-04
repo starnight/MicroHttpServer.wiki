@@ -10,11 +10,13 @@
 
 * MAX_HTTP_CLIENT		5
 
-* SOCKET
-
 * MAX_HEADER_FIELDS	20
 
-## Structures
+## Datatypes & Structures
+
+```c
+typedef int SOCKET
+```
 
 ```c
 typedef struct _HTTPServer {
