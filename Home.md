@@ -34,6 +34,10 @@ make
 
 Open your web browser and access the URL: http://localhost:8001
 
+## APIs
+
+* C Version: [C API](C API)
+
 ## Reference
 
 * [RFC 2616](https://tools.ietf.org/html/rfc2616)
