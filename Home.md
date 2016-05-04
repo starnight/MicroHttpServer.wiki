@@ -36,6 +36,8 @@ Open your web browser and access the URL: http://localhost:8001
 
 ## APIs
 
+* Python Version: [Py API](Py API)
+
 * C Version: [C API](C API)
 
 ## Reference
