@@ -14,10 +14,12 @@
 
 ## Datatypes & Structures
 
+* Define socket datatype
 ```c
 typedef int SOCKET
 ```
 
+* Define HTTP server basic structure
 ```c
 typedef struct _HTTPServer {
 	SOCKET sock;
@@ -26,6 +28,8 @@ typedef struct _HTTPServer {
 	fd_set _write_sock_pool;
 } HTTPServer;
 ```
+
+
 ```c
 typedef struct _HTTPHeaderField {
 	char *key;
