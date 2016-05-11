@@ -29,7 +29,7 @@ typedef struct _HTTPServer {
 } HTTPServer;
 ```
 
-
+* Define the field structure of HTTP Header
 ```c
 typedef struct _HTTPHeaderField {
 	char *key;
@@ -37,6 +37,7 @@ typedef struct _HTTPHeaderField {
 } HTTPHeaderField;
 ```
 
+* Enumerate HTTP methods
 ```c
 typedef enum {
 	HTTP_GET,
@@ -47,6 +48,7 @@ typedef enum {
 } HTTPMethod;
 ````
 
+* Define HTTP request header structure
 ```c
 typedef struct _HTTPReqHeader {
 	HTTPMethod Method;
@@ -57,6 +59,7 @@ typedef struct _HTTPReqHeader {
 } HTTPReqHeader;
 ```
 
+* Define HTTP request message structure
 ```c
 typedef struct _HTTPReqMessage {
 	HTTPReqHeader Header;
@@ -66,6 +69,7 @@ typedef struct _HTTPReqMessage {
 } HTTPReqMessage;
 ```
 
+* Define HTTP response header structure
 ```c
 typedef struct _HTTPResHeader {
 	char *Version;
@@ -76,6 +80,7 @@ typedef struct _HTTPResHeader {
 } HTTPResHeader;
 ```
 
+* Define HTTP response message structure
 ```c
 typedef struct _HTTPResMessage {
 	HTTPResHeader Header;
