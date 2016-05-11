@@ -14,12 +14,12 @@
 
 ## Datatypes & Structures
 
-* Define socket datatype
+* Declare socket datatype
 ```c
 typedef int SOCKET
 ```
 
-* Define HTTP server basic structure
+* Declare and define HTTP server basic structure
 ```c
 typedef struct _HTTPServer {
 	SOCKET sock;
@@ -29,7 +29,7 @@ typedef struct _HTTPServer {
 } HTTPServer;
 ```
 
-* Define the field structure of HTTP Header
+* Declare and define the field structure of HTTP Header
 ```c
 typedef struct _HTTPHeaderField {
 	char *key;
@@ -48,7 +48,7 @@ typedef enum {
 } HTTPMethod;
 ````
 
-* Define HTTP request header structure
+* Declare and define HTTP request header structure
 ```c
 typedef struct _HTTPReqHeader {
 	HTTPMethod Method;
@@ -59,7 +59,7 @@ typedef struct _HTTPReqHeader {
 } HTTPReqHeader;
 ```
 
-* Define HTTP request message structure
+* Declare and define HTTP request message structure
 ```c
 typedef struct _HTTPReqMessage {
 	HTTPReqHeader Header;
@@ -69,7 +69,7 @@ typedef struct _HTTPReqMessage {
 } HTTPReqMessage;
 ```
 
-* Define HTTP response header structure
+* Declare and define HTTP response header structure
 ```c
 typedef struct _HTTPResHeader {
 	char *Version;
@@ -80,7 +80,7 @@ typedef struct _HTTPResHeader {
 } HTTPResHeader;
 ```
 
-* Define HTTP response message structure
+* Declare and define HTTP response message structure
 ```c
 typedef struct _HTTPResMessage {
 	HTTPResHeader Header;
