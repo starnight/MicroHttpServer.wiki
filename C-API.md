@@ -108,6 +108,13 @@ typedef struct _HTTPReqMessage {
 } HTTPReqMessage;
 ```
 
+It is whole HTTP request message.
+
+* Header: The HTTP request message header.
+* Body: The character string pointer of this HTTP request message body.
+* _buf: The real buffer where the HTTP request message located which is a character string pointer.
+* _index: The length of the real buffer in bytes.
+
 ### Declare and define HTTP response header structure
 ```c
 typedef struct _HTTPResHeader {
