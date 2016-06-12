@@ -62,8 +62,8 @@ typedef struct _HTTPHeaderField {
 
 It is one HTTP message header key-value pair field.
 
-* key: The string of one HTTP message header field name.
-* value: The string of one HTTP message header field value.
+* key: The character string pointer of one HTTP message header field name.
+* value: The character string of one HTTP message header field value.
 
 ### Enumerate HTTP methods
 ```c
@@ -89,6 +89,14 @@ typedef struct _HTTPReqHeader {
 	unsigned int Amount;
 } HTTPReqHeader;
 ```
+
+It is HTTP request message header.
+
+* Method: Represents the method of this request.
+* URI: The character string pointer of the URI of this request.
+* Version: The character string pointer represents the HTTP version of this request.
+* Fields: The HTTPHeaderField array records HTTP request message header fields one by one.
+* Amount: The total amount of this HTTP request message header fields.
 
 ### Declare and define HTTP request message structure
 ```c
