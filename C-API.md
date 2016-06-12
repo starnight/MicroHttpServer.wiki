@@ -126,6 +126,14 @@ typedef struct _HTTPResHeader {
 } HTTPResHeader;
 ```
 
+It is HTTP respnose message header.
+
+* Version: The character string pointer represents the HTTP version of this response.
+* StatusCode: The character string pointer of the HTTP status code of this response.
+* Description: The character string pointer of the description of the status code of this response.
+* Fields: The HTTPHeaderField array records HTTP response message header fields one by one.
+* Amount: The total amount of this HTTP response message header fields.
+
 ### Declare and define HTTP response message structure
 ```c
 typedef struct _HTTPResMessage {
