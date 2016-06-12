@@ -167,3 +167,32 @@ The callback function pointer type of the HTTP request.
 * res: The HTTP response message.
 
 PS. Both _req_ and _res_ have allocated memory spaces for buffers by the Micro HTTP Server library.
+
+## Functions
+
+### Initial HTTP server
+```c
+void HTTPServerInit(HTTPServer *srv, uint16_t port);
+```
+
+Initial Micro HTTP Server with designated listening port.
+
+##### Parameters
+
+* srv: HTTP server instance.
+* port: Server listening port number.
+
+### Make HTTP server being running
+```c
+void HTTPServerRun(HTTPServer *srv, HTTPREQ_CALLBACK callback);
+
+#define HTTPServerRunLoop(srv, callback) { \
+	while(1) { \
+		HTTPServerRun(srv, callback); \
+	}}
+```
+
+### Close HTTP server
+```c
+void HTTPServerClose(HTTPServer *srv);
+```
