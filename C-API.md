@@ -6,14 +6,12 @@ These macros should be customized according to your application by yourself.
 
 * MAX_HEADER_SIZE	_1024_
 
-  It is the maximum buffer size in bytes for each HTTP message header.
-
+  It is the maximum buffer size in bytes for each HTTP message header.  
   **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
 
 * MAX_BODY_SIZE		_2048_
 
-  It is the maximum buffer size in bytes for each HTTP message body.
-
+  It is the maximum buffer size in bytes for each HTTP message body.  
   **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
 
 * MTS_PORT		_8001_
@@ -30,14 +28,16 @@ These macros should be customized according to your application by yourself.
 
 ## Datatypes & Structures
 
-* Declare socket datatype
+### Declare socket datatype
+
 ```c
 typedef int SOCKET
-```
+```  
 
   Define socket datatype.
 
-* Declare and define HTTP server basic structure
+
+### Declare and define HTTP server basic structure
 ```c
 typedef struct _HTTPServer {
 	SOCKET sock;
@@ -47,7 +47,7 @@ typedef struct _HTTPServer {
 } HTTPServer;
 ```
 
-* Declare and define the field structure of HTTP Header
+### Declare and define the field structure of HTTP Header
 ```c
 typedef struct _HTTPHeaderField {
 	char *key;
@@ -55,7 +55,7 @@ typedef struct _HTTPHeaderField {
 } HTTPHeaderField;
 ```
 
-* Enumerate HTTP methods
+### Enumerate HTTP methods
 ```c
 typedef enum {
 	HTTP_GET,
@@ -66,7 +66,7 @@ typedef enum {
 } HTTPMethod;
 ````
 
-* Declare and define HTTP request header structure
+### Declare and define HTTP request header structure
 ```c
 typedef struct _HTTPReqHeader {
 	HTTPMethod Method;
@@ -77,7 +77,7 @@ typedef struct _HTTPReqHeader {
 } HTTPReqHeader;
 ```
 
-* Declare and define HTTP request message structure
+### Declare and define HTTP request message structure
 ```c
 typedef struct _HTTPReqMessage {
 	HTTPReqHeader Header;
@@ -87,7 +87,7 @@ typedef struct _HTTPReqMessage {
 } HTTPReqMessage;
 ```
 
-* Declare and define HTTP response header structure
+### Declare and define HTTP response header structure
 ```c
 typedef struct _HTTPResHeader {
 	char *Version;
@@ -98,7 +98,7 @@ typedef struct _HTTPResHeader {
 } HTTPResHeader;
 ```
 
-* Declare and define HTTP response message structure
+### Declare and define HTTP response message structure
 ```c
 typedef struct _HTTPResMessage {
 	HTTPResHeader Header;
