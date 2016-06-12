@@ -4,27 +4,27 @@
 
 These macros should be customized according to your application by yourself.
 
-* MAX_HEADER_SIZE	1024
+* MAX_HEADER_SIZE	_1024_
 
   It is the maximum buffer size in bytes for each HTTP message header.
 
   **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
 
-* MAX_BODY_SIZE		2048
+* MAX_BODY_SIZE		_2048_
 
   It is the maximum buffer size in bytes for each HTTP message body.
 
   **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
 
-* MTS_PORT		8001
+* MTS_PORT		_8001_
 
   Listening port of Micro HTTP Server.
 
-* MAX_HTTP_CLIENT	5
+* MAX_HTTP_CLIENT	_5_
 
   The maximum number of clients could connect at the same time.
 
-* MAX_HEADER_FIELDS	20
+* MAX_HEADER_FIELDS	_20_
 
   The maximum number of the HTTP message header feilds.
 
