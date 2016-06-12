@@ -134,6 +134,8 @@ It is HTTP respnose message header.
 * Fields: The HTTPHeaderField array records HTTP response message header fields one by one.
 * Amount: The total amount of this HTTP response message header fields.
 
+PS. HTTPResHeader is not being used for now.  Members in HTTPResHeader have not been mapped by teh Micro HTTP Server library, because ones may have the HTTP response string directly to have better performance.
+
 ### Declare and define HTTP response message structure
 ```c
 typedef struct _HTTPResMessage {
@@ -143,3 +145,10 @@ typedef struct _HTTPResMessage {
 	uint16_t _index;
 } HTTPResMessage;
 ```
+
+It is whole HTTP response message.
+
+* Header: The HTTP response message header.
+* Body: The character string pointer of this HTTP response message body.
+* _buf: The real buffer where the HTTP response message located which is a character string pointer.
+* _index: The length of the real buffer in bytes.
