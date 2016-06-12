@@ -156,7 +156,14 @@ It is whole HTTP response message.
 ### HTTP request callback function pointer type
 
 ```c
-typedef void (*HTTPREQ_CALLBACK)(HTTPReqMessage *, HTTPResMessage *);
+typedef void (*HTTPREQ_CALLBACK)(HTTPReqMessage *req, HTTPResMessage *res);
 ```
 
 The callback function pointer type of the HTTP request.
+
+#### Parameters
+
+* req: The parsed HTTP request message.
+* res: The HTTP response message.
+
+PS. Both req and res have allocated memory spaces for buffers by the Micro HTTP Server library.
