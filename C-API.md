@@ -35,6 +35,8 @@ These macros should be customized according to your application by yourself.
 typedef int SOCKET
 ```
 
+  Define socket datatype.
+
 * Declare and define HTTP server basic structure
 ```c
 typedef struct _HTTPServer {
