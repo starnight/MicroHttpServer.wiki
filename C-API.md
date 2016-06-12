@@ -60,6 +60,11 @@ typedef struct _HTTPHeaderField {
 } HTTPHeaderField;
 ```
 
+It is one HTTP message header key-value pair field.
+
+* key: The string of one HTTP message header field name.
+* value: The string of one HTTP message header field value.
+
 ### Enumerate HTTP methods
 ```c
 typedef enum {
