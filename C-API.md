@@ -47,6 +47,11 @@ typedef struct _HTTPServer {
 } HTTPServer;
 ```
 
+* sock: The HTTP server listening socket.
+* _max_sock: This should always be the maximum file descriptor number of usable sockets in HTTP server application.
+* _read_sock_pool: It is the file descriptor set that the HTTP server application may to read.
+* _write_sock_pool: It is the file descriptor set that the HTTP server application may to write.
+
 ### Declare and define the field structure of HTTP Header
 ```c
 typedef struct _HTTPHeaderField {
