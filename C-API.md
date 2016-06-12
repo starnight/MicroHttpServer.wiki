@@ -152,3 +152,11 @@ It is whole HTTP response message.
 * Body: The character string pointer of this HTTP response message body.
 * _buf: The real buffer where the HTTP response message located which is a character string pointer.
 * _index: The length of the real buffer in bytes.
+
+### HTTP request callback function pointer type
+
+```c
+typedef void (*HTTPREQ_CALLBACK)(HTTPReqMessage *, HTTPResMessage *);
+```
+
+The callback function pointer type of the HTTP request.
