@@ -31,7 +31,7 @@ These macros should be customized according to your application by yourself.
 ### Declare socket datatype
 
 ```c
-typedef int SOCKET
+typedef int SOCKET;
 ```  
 
   Define socket datatype.
@@ -75,6 +75,9 @@ typedef enum {
 	HTTP_NUM_METHOD
 } HTTPMethod;
 ````
+
+List the HTTP request methods.  
+_HTTP_NUM_MEHTOD_ will be the amount of kinds request method.
 
 ### Declare and define HTTP request header structure
 ```c
