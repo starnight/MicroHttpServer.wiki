@@ -7,12 +7,12 @@ These macros should be customized according to your application by yourself.
 * MAX_HEADER_SIZE	_1024_
 
   It is the maximum buffer size in bytes for each HTTP message header.  
-  **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
+  _MAX_HEADER_SIZE_ + _MAX_BODY_SIZE_ is the total buffer size in byes for each HTTP message.
 
 * MAX_BODY_SIZE		_2048_
 
   It is the maximum buffer size in bytes for each HTTP message body.  
-  **MAX_HEADER_SIZE + MAX_BODY_SIZE** is the total buffer size in byes for each HTTP message.
+  _MAX_HEADER_SIZE_ + _MAX_BODY_SIZE_ is the total buffer size in byes for each HTTP message.
 
 * MTS_PORT		_8001_
 
@@ -166,4 +166,4 @@ The callback function pointer type of the HTTP request.
 * req: The parsed HTTP request message.
 * res: The HTTP response message.
 
-PS. Both req and res have allocated memory spaces for buffers by the Micro HTTP Server library.
+PS. Both _req_ and _res_ have allocated memory spaces for buffers by the Micro HTTP Server library.
