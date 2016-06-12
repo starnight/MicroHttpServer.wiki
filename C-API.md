@@ -161,7 +161,7 @@ typedef void (*HTTPREQ_CALLBACK)(HTTPReqMessage *req, HTTPResMessage *res);
 
 The callback function pointer type of the HTTP request.
 
-#### Parameters
+##### Parameters
 
 * req: The parsed HTTP request message.
 * res: The HTTP response message.
