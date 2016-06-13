@@ -179,7 +179,7 @@ Initial Micro HTTP Server with designated listening port.
 
 ##### Parameters
 
-* srv: HTTP server instance.
+* srv: The pointer of HTTP server instance.
 * port: Server listening port number.
 
 ### Make HTTP server being running
@@ -192,7 +192,21 @@ void HTTPServerRun(HTTPServer *srv, HTTPREQ_CALLBACK callback);
 	}}
 ```
 
+_HTTPServerRun_ will check the server socket and all of interesting client sockets, then parse the requests and send the responses one time.  
+_HTTPServerRunLoop_ will do the works that _HTTPServerRun_ does forever.
+
+##### Parameters
+
+* srv: The pointer of HTTP server instance.
+* callback: The callback function will be executed when HTTP server gets a new HTTP request message.
+
 ### Close HTTP server
 ```c
 void HTTPServerClose(HTTPServer *srv);
 ```
+
+Close the HTTP server.
+
+##### Parameters
+
+* srv: The pointer of HTTP server instance.
