@@ -215,6 +215,8 @@ Close the HTTP server.
 
 ## Macro defined varables
 
+These macros should be customized according to your application by yourself.
+
 * MAX_HTTP_ROUTES	_10_
 
   Amount of HTTP URI routes.
