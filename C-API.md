@@ -1,4 +1,4 @@
-# C API
+# C API - Core Library
 
 ## Macro defined varables
 
