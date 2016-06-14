@@ -210,3 +210,40 @@ Close the HTTP server.
 ##### Parameters
 
 * srv: The pointer of HTTP server instance.
+
+# C API - Middileware Library
+
+## Macro defined varables
+
+* MAX_HTTP_ROUTES	_10_
+
+  Amount of HTTP URI routes.
+
+* STATIC_FILE_FOLDER	_"static/"_
+
+  Static files' sub-directory path.
+
+## Functions
+
+### Add a HTTP Route
+```c
+int AddRoute(HTTPMethod method, char *uri, HTTPREQ_CALLBACK callback);
+```
+Add a request method, URI and the corresponding callback into the route table.
+
+##### Parameters
+
+* method: HTTP request method.
+* uri: HTTP request URI.
+* callback: The callback function will be executed when HTTP server gets a matech HTTP request method and URI.
+
+### Dispatch the HTTP Method and URI
+```c
+void Dispatch(HTTPReqMessage *req, HTTPResMessage *res);
+```
+Dispatch the HTTP method and URI according to the route table.
+
+##### Parameters
+
+* req: The parsed HTTP request message.
+* res: The HTTP response message.
