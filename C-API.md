@@ -14,9 +14,9 @@ These macros should be customized according to your application by yourself.
   It is the maximum buffer size in bytes for each HTTP message body.  
   _MAX_HEADER_SIZE_ + _MAX_BODY_SIZE_ is the total buffer size in byes for each HTTP message.
 
-* MTS_PORT		_8001_
+* MHS_PORT		_8001_
 
-  Listening port of Micro HTTP Server.
+  Default listening port of Micro HTTP Server.
 
 * MAX_HTTP_CLIENT	_5_
 
