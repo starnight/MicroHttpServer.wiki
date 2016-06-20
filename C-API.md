@@ -185,7 +185,9 @@ Initial Micro HTTP Server with designated listening port.
 ### Make HTTP server being running
 ```c
 void HTTPServerRun(HTTPServer *srv, HTTPREQ_CALLBACK callback);
-
+```
+or
+```c
 #define HTTPServerRunLoop(srv, callback) { \
 	while(1) { \
 		HTTPServerRun(srv, callback); \
