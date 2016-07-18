@@ -249,7 +249,7 @@ Add a request method, URI and the corresponding callback into the route table.
 
 * method: HTTP request method.
 * uri: HTTP request URI.
-* saf: The callback function will be executed when HTTP server gets a matech HTTP request method and URI.
+* saf: The server application function will be executed when HTTP server gets a matech HTTP request method and URI.
 
 ### Dispatch the HTTP Method and URI
 ```c
