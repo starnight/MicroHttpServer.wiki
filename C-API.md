@@ -227,11 +227,21 @@ These macros should be customized according to your application by yourself.
 
   Static files' sub-directory path.
 
+## Datatypes
+
+### Declare server application function (SAF) datatype
+
+```c
+typedef HTTPREQ_CALLBACK SAF;
+```  
+
+  Define server application function (SAF) datatype.
+
 ## Functions
 
 ### Add a HTTP Route
 ```c
-int AddRoute(HTTPMethod method, char *uri, HTTPREQ_CALLBACK callback);
+int AddRoute(HTTPMethod method, char *uri, SAF saf);
 ```
 Add a request method, URI and the corresponding callback into the route table.
 
@@ -239,7 +249,7 @@ Add a request method, URI and the corresponding callback into the route table.
 
 * method: HTTP request method.
 * uri: HTTP request URI.
-* callback: The callback function will be executed when HTTP server gets a matech HTTP request method and URI.
+* saf: The callback function will be executed when HTTP server gets a matech HTTP request method and URI.
 
 ### Dispatch the HTTP Method and URI
 ```c
