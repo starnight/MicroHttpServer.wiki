@@ -70,12 +70,13 @@ class HTTPServer:
 	def __init__(self, host="", port=8000):
 		self.HOST = host
 		self.PORT = port
+		self.MAX_CLIENT = MAX_HTTP_CLIENT
 		...
 		self.sock.bind((self.HOST, self.PORT))
 		...
 
 		# Start server socket listening.
-		self.sock.listen(5)
+		self.sock.listen(self.MAX_CLIENT)
 		...
 
 	def Run(self, callback):
@@ -92,6 +93,7 @@ class HTTPServer:
 
 * HOST: The server IP.  It can be a zero lenth string.
 * PORT: The server's listening port.
+* MAX_CLIENT: The max number of concurrent clients.
 
 ##### Methods
 
