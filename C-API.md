@@ -161,7 +161,7 @@ typedef void (*HTTPREQ_CALLBACK)(HTTPReqMessage *req, HTTPResMessage *res);
 
 The callback function pointer type of the HTTP request.
 
-##### Parameters
+##### Arguments
 
 * req: The parsed HTTP request message.
 * res: The HTTP response message.
@@ -177,7 +177,7 @@ void HTTPServerInit(HTTPServer *srv, uint16_t port);
 
 Initial Micro HTTP Server with designated listening port.
 
-##### Parameters
+##### Arguments
 
 * srv: The pointer of HTTP server instance.
 * port: Server listening port number.
@@ -197,7 +197,7 @@ or
 _HTTPServerRun_ will check the server socket and all of interesting client sockets, then parse the requests and send the responses one time.  
 _HTTPServerRunLoop_ will do the works that _HTTPServerRun_ does forever.
 
-##### Parameters
+##### Arguments
 
 * srv: The pointer of HTTP server instance.
 * callback: The callback function will be executed when HTTP server gets a new HTTP request message.
@@ -209,7 +209,7 @@ void HTTPServerClose(HTTPServer *srv);
 
 Close the HTTP server.
 
-##### Parameters
+##### Arguments
 
 * srv: The pointer of HTTP server instance.
 
@@ -245,7 +245,7 @@ int AddRoute(HTTPMethod method, char *uri, SAF saf);
 ```
 Add a request method, URI and the corresponding server application function (SAF) into the route table.
 
-##### Parameters
+##### Arguments
 
 * method: HTTP request method.
 * uri: HTTP request URI.
@@ -257,7 +257,7 @@ void Dispatch(HTTPReqMessage *req, HTTPResMessage *res);
 ```
 Dispatch the HTTP method and URI according to the route table.
 
-##### Parameters
+##### Arguments
 
 * req: The parsed HTTP request message.
 * res: The HTTP response message.
