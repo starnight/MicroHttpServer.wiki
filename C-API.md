@@ -182,6 +182,18 @@ Initial Micro HTTP Server with designated listening port.
 * srv: The pointer of HTTP server instance.
 * port: Server listening port number.
 
+### Join an access point
+```c
+int JoinAccessPoint(char *ap, char *pwd);
+```
+
+Join the designated AP.
+
+##### Arguments
+
+* ap: The SSID of the AP.
+* pwd: The password of the AP.
+
 ### Make HTTP server being running
 ```c
 void HTTPServerRun(HTTPServer *srv, HTTPREQ_CALLBACK callback);
